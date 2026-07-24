@@ -20,6 +20,8 @@ Focus: LLM compression, structured pruning, low-rank approximation, long-context
 
 View repository: https://github.com/fariza1743/MUSHROOM-SVD
 
+Part of End-to-end transformer inference : https://github.com/fariza1743/EdgeSWA-FPGA-Sliding-Window-Attention-Accelerator-on-PYNQ-Z1/tree/main
+
 ## Published Works
 
 * Parameter-Efficient Convolutional GRU Network with Temporal Regularization for Personalized Prandial Recommendations in Glycemic Control (Accepted in IEEE EMBC 2026)
