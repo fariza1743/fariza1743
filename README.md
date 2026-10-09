@@ -4,15 +4,16 @@
 
 <p align="center"> Model Compression • Efficient AI Accelerator Design • Algorithm-Hardware Co-design </p>
 
-I am a Ph.D. student in Electrical and Computer Engineering at The University of Texas at El Paso (UTEP). My research focuses on developing efficient and deployable artificial intelligence systems through model compression and hardware–software co-design.
+I am a Ph.D. student in Electrical and Computer Engineering at The University of Texas at El Paso (UTEP). My research focuses on developing efficient, deployable AI systems through model compression and hardware–software co-design.
 
-I received my B.Sc. in Electrical and Electronic Engineering from the Bangladesh University of Engineering and Technology (BUET), where I specialized in communication and signal processing.
+I received my B.Sc. in Electrical and Electronic Engineering from the Bangladesh University of Engineering and Technology (BUET), where my major was in communication and signal processing.
 
 
 ## Current Research
-* MUSHROOM-SVD: Energy-Efficient LLM Pruning 
-* End-to-end transformer inference on edge FPGA
-* LLM Based RTL Cleanup for FPGA PPA
+
+* End-to-end transformer inference on edge FPGA - 1st (Solo)
+* LLM Based RTL Cleanup for FPGA PPA - 1st (Solo)
+* ReSPLIN: Energy-effcient LLM Pruning (In Submission) -1st (Solo)
 
 MUSHROOM-SVD investigates structured, calibration-aware compression of transformer models for energy-efficient inference. The project studies layer-sensitive pruning, hidden-channel reduction, low-rank attention compression, and the relationship between model quality, latency, memory, and GPU energy consumption.
 
@@ -24,20 +25,20 @@ Part of End-to-end transformer inference : https://github.com/fariza1743/EdgeSWA
 
 ## Published Works
 
-* Parameter-Efficient Convolutional GRU Network with Temporal Regularization for Personalized Prandial Recommendations in Glycemic Control (Accepted in IEEE EMBC 2026)
+* Parameter-Efficient Convolutional GRU Network with Temporal Regularization for Personalized Prandial Recommendations in Glycemic Control (Accepted in IEEE EMBC 2026)- First author
 
-I developed parameter-efficient neural networks for personalized biomedical decision support. My Conv-GRU work combines convolutional feature extraction, gated recurrent modeling, and temporal regularization for prandial insulin and carbohydrate recommendations.
+Developed a parameter-efficient neural network for personalized biomedical decision support. My Conv-GRU work combines convolutional feature extraction, gated recurrent modeling, and temporal regularization for prandial insulin and carbohydrate recommendations.
 
 View repository: https://github.com/fariza1743/Conv-GRU
 
-* Embedded AI for Subject-Independent Brain Computer Interface using EEG Signals (Accepted in IEEE MWSCAS 2026)
+* Embedded AI for Subject-Independent Brain Computer Interface using EEG Signals (Accepted in IEEE MWSCAS 2026)- Co-author
 
-* Undergraduate Thesis (Published in IEEE R10 HTC 2023)
+* Undergraduate Thesis (Published in IEEE R10 HTC 2023)- First Author
 Leveraging Gram Matrix Representation in Shallow DNN for GI Tract MRI Scanned Image Segmentation.
 
 Developed a computationally efficient shallow neural network for gastrointestinal tract MRI segmentation. The method uses Gram-matrix-based feature interactions to provide competitive segmentation performance with fewer trainable parameters than several deeper architectures.
 
-This work was completed as my undergraduate thesis and published through IEEE.
+Completed this work as my undergraduate thesis and published it in IEEE.
 
 ## Technical Skills
 
@@ -52,9 +53,10 @@ Model Compression • AI Hardware Acceleration • LLMs for Chip Design
 
 Hardware and Systems
 
-FPGA • RTL Design • Yosys • Icarus Verilog • CUDA • Linux • Git
+FPGA • RTL Design • Yosys • Icarus Verilog 
 
 ## Contests
+Finalist in CSAW AI Hardware Attack Challenge 2026
 
 1st Place in NSSD LAST-X LLM for Security Challenge 2026 
 https://last-x-workshop.github.io/competition.html
